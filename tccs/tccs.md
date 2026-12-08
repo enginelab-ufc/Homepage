@@ -1,151 +1,162 @@
 # 🎓 Trabalhos de Conclusão de Curso - EngineLab
 
-Este diretório contém informações sobre todos os Trabalhos de Conclusão de Curso (TCCs) desenvolvidos no EngineLab, organizados por ano e área de pesquisa.
+Este diretório contém informações sobre todos os Trabalhos de Conclusão de Curso (TCCs) desenvolvidos no EngineLab.
 
 ## 📊 Estatísticas
 
-- **Total de TCCs:** 40+
-- **Em andamento:** 8
-- **Concluídos em 2024:** 12
+- **Total de TCCs:** x
+- **Em andamento:** x
+
+## 2026
+
+#### [Variantes do Jogo de Polícia e Ladrão em Produtos Cartesianos de Grafos Orientados Acíclicos e Ciclos]
+**Aluna:** Maria Clara Pereira de Sousa 
+**Orientadores:** Prof. Dr. Rafael Martins Barros e Prof. Dr. Rennan Ferreira Dantas
+**Data**: 18/12/2026
+
+📄 [Monografia (PDF)](link-para-pdf)  
+
+---
+
+#### [Construção de grafos de conhecimento orientada por ontologia a partir de atas de reunião: um benchmark de modelos largos de linguagem]
+**Aluna:** Giovanna Maria Veríssimo Xavier
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Carlos de Oliveira Caminha Neto
+**Data**: 30/11/2026
+
+📄 [Monografia (PDF)](link-para-pdf)  
+
+---
+
+#### [Geração de dados tabulares sintéticos com modelos de linguagem de grande escala para o tratamento do desbalanceamento de classes]
+**Aluna:** Maria Fernanda Aquino Freitas Scarcela
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Carlos de Oliveira Caminha Neto
+**Data**: 30/11/2026
+
+📄 [Monografia (PDF)](link-para-pdf)  
+
+---
+
+#### [Biblioteca modular para previsão de séries temporais com modelos de linguagem de grande escala]
+**Aluno:** Wesley Barbosa Silva
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Carlos de Oliveira Caminha Neto
+**Data**: 30/10/2026
+
+📄 [Monografia (PDF)](link-para-pdf)  
+
+---
+
+#### [O uso de aprendizado de máquina à morfometria dos seios paranasais para estimativa do sexo biológico]
+**Aluno:** João Victor de Oliveira Rodrigues
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Bruno Ricelli dos Santos Silva
+**Data**: 27/07/2026
+
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/87287)  
+
+---
+
+#### [Implantação de recursos de acessibilidade web no observatório de dados abertos dos sertões de Crateús]
+**Aluno:** Lúcio Cauper Freitas de França
+**Orientadores:** Prof. Dr. Lisieux Marie Marinho dos Santos Andrade e Prof. Dr. Amanda Drielly Pires Venceslau
+**Data**: 22/01/2026
+
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/84613)  
+
+---
+
+#### [ARAMIS: uma ferramenta multiagente integrada com LLM Open-Source para apoio à correção de TCCs de estudantes de graduação ARAMIS: a Multi-agent Tool Integrated]
+**Aluno:** Gustavo Campelo de Sousa
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Antonio Emerson Barros Tomaz
+**Data**: 19/01/2026
+
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/84630)  
+
+---
 
 ## 2025
 
-### Processamento de Linguagem Natural
+#### [Carcará: sistema para integração de dados meteorológicos e hidrológicos no semiárido brasileiro]
+**Aluno:** Mikael Mota Feitosa Sales
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Bruno Ricelli dos Santos Silva
+**Data**: 08/12/2025
 
-#### [Título do TCC 1]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Breve descrição do trabalho desenvolvido, objetivos e resultados alcançados. Este TCC explorou técnicas de...
-
-**Tecnologias:** `Python` `Transformers` `BERT` `FastAPI`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)  
-🎥 [Apresentação](link-para-video)
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/84644)  
 
 ---
 
-#### [Título do TCC 2]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Desenvolvimento de um sistema de análise de sentimentos aplicado a...
+#### [Sistema de monitoramento de abelhas apis mellifera]
+**Aluno:** Raylander Marques Melo
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Renato William Rodrigues de Souza
+**Data**: 10/03/2025
 
-**Tecnologias:** `Python` `spaCy` `TensorFlow` `Docker`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/80027)  
 
 ---
 
-### Visão Computacional
+#### [Previsão de séries temporais orientada por prompt com modelos de linguagem de grande escalas]
+**Aluno:** Luiz Zairo Bastos Viana
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Carlos de Oliveira Caminha Neto
+**Data**: 10/03/2025
 
-#### [Título do TCC 3]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Sistema de detecção e reconhecimento de objetos utilizando redes neurais convolucionais...
-
-**Tecnologias:** `Python` `PyTorch` `OpenCV` `YOLO`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)  
-🏆 **Menção Honrosa**
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/80020)  
 
 ---
 
-#### [Título do TCC 4]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Aplicação de técnicas de deep learning para segmentação semântica de imagens médicas...
+#### [Um estudo comparativo de modelos de aprendizado de máquina para classificação de flores apícolas: integrando extratores de texturas e classificadores]
+**Aluna:** Leticia Torres Pereira
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Renato William Rodrigues de Souza
+**Data**: 07/03/2025
 
-**Tecnologias:** `Python` `TensorFlow` `U-Net` `Keras`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/79979)  
 
 ---
 
-### Internet das Coisas
 
-#### [Título do TCC 5]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Sistema IoT para monitoramento ambiental em tempo real utilizando sensores e comunicação MQTT...
+#### [Utilização de técnica RAG para geração de diálogos em RPGS]
+**Aluna:** Gabriel Rudan Sales Matos
+**Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Artur de Oliveira da Rocha Franco
+**Data**: 17/02/2025
 
-**Tecnologias:** `Arduino` `ESP32` `MQTT` `Node-RED` `InfluxDB`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)  
-🎥 [Demo](link-para-video)
-
----
-
-#### [Título do TCC 6]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Desenvolvimento de uma plataforma de automação residencial com controle via aplicativo móvel...
-
-**Tecnologias:** `Raspberry Pi` `Python` `React Native` `Firebase`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
-
----
-
-### Desenvolvimento de Sistemas
-
-#### [Título do TCC 7]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Plataforma web para gerenciamento de projetos acadêmicos com integração de ferramentas colaborativas...
-
-**Tecnologias:** `React` `Node.js` `PostgreSQL` `Docker`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
+📄 [Monografia (PDF)](https://repositorio.ufc.br/handle/riufc/79985)  
 
 ---
 
 ## 2024
 
-### Processamento de Linguagem Natural
+#### [Contagem e identificação de pessoas em sala de aula através de visão computacional e internet das coisas]
+**Aluna:** Marlon Gonçalves Duarte
+**Orientadores:** Prof. Dr. Filipe Fernandes dos Santos Brasil de Matos e Prof. Dr. Marciel Barros Pereira
+**Data**: 03/10/2024
 
-#### [Título do TCC 8]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Chatbot inteligente para atendimento ao cliente utilizando técnicas de NLP...
-
-**Tecnologias:** `Python` `Rasa` `spaCy` `Redis`
-
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/78419)  
 
 ---
 
-### Visão Computacional
 
-#### [Título do TCC 9]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Sistema de reconhecimento facial para controle de acesso...
 
-**Tecnologias:** `Python` `OpenCV` `face_recognition` `Flask`
 
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
 
----
 
-### Internet das Coisas
 
-#### [Título do TCC 10]
-**Aluno:** Nome do Aluno  
-**Orientador:** Prof. Dr. Nome do Professor  
-**Descrição:** Rede de sensores sem fio para agricultura de precisão...
 
-**Tecnologias:** `LoRa` `Arduino` `Python` `Grafana`
 
-📂 [Repositório do Projeto](https://github.com/enginelabufc/tcc-nome-projeto)  
-📄 [Monografia (PDF)](link-para-pdf)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <div align="center">
 
 [← Voltar ao README Principal](../README.md)
