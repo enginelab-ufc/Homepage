@@ -21,6 +21,61 @@ Zairo Bastos1, João David Freitas, José Wellington Franco and Carlos Caminha
 ## 2026
 
 
+#### **[Detecção Automatizada de Desinformadores em Grupos Públicos do WhatsApp Utilizando Redes Neurais para Grafos]**   
+**Autores:**  Saulo Cavalcante, Mikael Sales, Dagoberto Silva, Fernanda Ferreira, Wellington Franco, Rennan Dantas, José M. Monteiro 
+**Conferência:** Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD 2026)
+**Área:** Grafos
+
+**Abstract:** O trabalho propõe detectar desinformadores no WhatsApp classificando usuários a partir de suas interações, modeladas como um grafo, e compara cinco redes neurais em grafos (GCN, GCNII, GraphSAGE, GAT e APPNP) com validação cruzada estratificada. Os resultados indicam que as GNNs capturam padrões da estrutura da rede que ajudam a identificar desinformadores, o que as torna promissoras para combater a desinformação.
+
+**Citação BibTeX:**
+```bibtex
+@inproceedings{sbbd,
+ author = {Saulo Cavalcante and Mikael Sales and Dagoberto Silva and Fernanda Ferreira and Wellington Franco and Rennan Dantas and José M. Monteiro},
+ title = { Detecção Automatizada de Desinformadores em Grupos Públicos do WhatsApp Utilizando Redes Neurais para Grafos},
+ booktitle = {Anais do XLI Simpósio Brasileiro de Bancos de Dados},
+ location = {São Carlos/SP},
+ year = {2026},
+ keywords = {},
+ issn = {2763-8979},
+ pages = {575--588},
+ publisher = {SBC},
+ address = {Porto Alegre, RS, Brasil},
+ doi = {10.5753/sbbd.2026.249265},
+ url = {https://sol.sbc.org.br/index.php/sbbd/article/view/43999}
+}
+```
+
+📄 [PDF](https://sol.sbc.org.br/index.php/sbbd/article/view/43999) | 🔗 [DOI](https://doi.org/10.5753/sbbd.2026.249265 ) | 💻 [Repositório]() 
+
+#### **[Detecção Automatizada de Desinformadores em Grupos Públicos do WhatsApp Utilizando Redes Neurais para Grafos]**   
+**Autores:**  Saulo Cavalcante, Mikael Sales, Dagoberto Silva, Fernanda Ferreira, Wellington Franco, Rennan Dantas, José M. Monteiro 
+**Conferência:** Anais do XLI Simpósio Brasileiro de Banco de Dados (SBBD 2026)
+**Área:** Grafos
+
+**Abstract:** O trabalho propõe detectar desinformadores no WhatsApp classificando usuários a partir de suas interações, modeladas como um grafo, e compara cinco redes neurais em grafos (GCN, GCNII, GraphSAGE, GAT e APPNP) com validação cruzada estratificada. Os resultados indicam que as GNNs capturam padrões da estrutura da rede que ajudam a identificar desinformadores, o que as torna promissoras para combater a desinformação.
+
+**Citação BibTeX:**
+```bibtex
+@inproceedings{sbbd,
+ author = {Saulo Cavalcante and Mikael Sales and Dagoberto Silva and Fernanda Ferreira and Wellington Franco and Rennan Dantas and José M. Monteiro},
+ title = { Detecção Automatizada de Desinformadores em Grupos Públicos do WhatsApp Utilizando Redes Neurais para Grafos},
+ booktitle = {Anais do XLI Simpósio Brasileiro de Bancos de Dados},
+ location = {São Carlos/SP},
+ year = {2026},
+ keywords = {},
+ issn = {2763-8979},
+ pages = {575--588},
+ publisher = {SBC},
+ address = {Porto Alegre, RS, Brasil},
+ doi = {10.5753/sbbd.2026.249265},
+ url = {https://sol.sbc.org.br/index.php/sbbd/article/view/43999}
+}
+```
+
+📄 [PDF](https://sol.sbc.org.br/index.php/sbbd/article/view/43999) | 🔗 [DOI](https://doi.org/10.5753/sbbd.2026.249265 ) | 💻 [Repositório]() 
+
+
 #### **[From Temporal Foundation to World Models: Counterfactual Probing with Exact Ground Truth]**   
 **Autores:** Maria Fernanda Aquino Freitas Scarcela, José Wellington Franco da Silva, Carlos Caminha, Dennis Thumm
 **Conferência:** NeurIPS 2026 Workshop: Foundation Models for Temporal Systems  From Forecasting to World Modeling
@@ -193,6 +248,27 @@ url={https://openreview.net/forum?id=R65DdJ7QBt}
 ```
 
 📄 [PDF](https://scholar.google.com/scholar_url?url=https://openreview.net/forum%3FnoteId%3D6fbcYFRoUL&hl=pt-BR&sa=T&oi=gsb&ct=res&cd=0&d=5448600554925989006&ei=eCkXa-GLBeXA6rQPgb7E-Qs&scisig=AC6f9ec7Hi_eicjVxazoViaFUIFP) | 🔗 [DOI]() | 💻 [Repositório](https://github.com/llm4time/llm4series) 
+
+
+#### **[ARAMIS: Uma ferramenta web integrada com LLM open-source para apoio à correção de TCCs de estudantes de graduação]**   
+**Autores:** Gustavo Campelo de Sousa, Pablo Kauan Martins Timbó, Luiz Zairo Bastos Viana, Antônio Emerson Barros Tomaz, José Wellington Franco da Silva, Carlos de Oliveira Caminha
+**Conferência:** Proceedings of the 17th International Conference on Computational Processing of Portuguese (PROPOR 2026)
+**Área:** Processamento de Linguagem Natural
+
+**Abstract:** O trabalho apresenta o ARAMIS, uma ferramenta multiagente baseada em LLMs open-source que revisa TCCs em português em três frentes: correção gramatical, encadeamento lógico e rigor metodológico. Mesmo em fase experimental, a ferramenta obteve 90,5/100 no teste de usabilidade SUS.
+
+**Citação BibTeX:**
+```bibtex
+@inproceedings{de2026aramis,
+  title={ARAMIS: Uma ferramenta web integrada com LLM open-source para apoio {\`a} corre{\c{c}}{\~a}o de TCCs de estudantes de gradua{\c{c}}{\~a}o},
+  author={de Sousa, Gustavo Campelo and Timb{\'o}, Pablo Kauan Martins and Viana, Luiz Zairo Bastos and Tomaz, Ant{\^o}nio Emerson Barros and da Silva, Jos{\'e} Wellington Franco and de Oliveira Caminha, Carlos},
+  booktitle={Proceedings of the 17th International Conference on Computational Processing of Portuguese (PROPOR 2026)-Vol. 2},
+  pages={1--4},
+  year={2026}
+}
+```
+
+📄 [PDF](https://scholar.google.com/scholar_url?url=https://aclanthology.org/2026.propor-2.1/&hl=pt-BR&sa=T&oi=gsb&ct=res&cd=0&d=18057306756283541167&ei=M1YYa8_LCa2v6rQP4vSy8QM&scisig=AC6f9eeetpqf7tIRsCYCGPewWZ9R) | 🔗 [DOI]() | 💻 [Repositório](https://enginelab.ufc.br/aramis/login_page) 
 
 ## 2025
 
