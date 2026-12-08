@@ -13,7 +13,7 @@ Zairo Bastos1, João David Freitas, José Wellington Franco and Carlos Caminha,
 
 ### Best Paper Award 🥇
 **A Multi-Dimensional Benchmark of Large Language Models for Time Series Forecasting**  
-Zairo Bastos1, João David Freitas, José Wellington Franco and Carlos Caminha
+Zairo Bastos, João David Freitas, José Wellington Franco and Carlos Caminha
 *25th International Conference on Machine Learning and Applications (ICMLA)*  
 
 ---
