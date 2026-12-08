@@ -4,8 +4,8 @@ Este diretório contém informações sobre todos os Trabalhos de Conclusão de 
 
 ## 📊 Estatísticas
 
-- **Total de TCCs:** x
-- **Em andamento:** x
+- **Total de TCCs:** 13
+- **Em andamento:** 5
 
 ## 2026
 
