@@ -8,8 +8,8 @@ Lista completa de artigos científicos, trabalhos publicados em conferências e 
 
 ### Best Paper Award 🥇
 **Prompt-Driven Time Series Forecasting with Large Language Models**  
-Zairo Bastos1, João David Freitas, José Wellington Franco and Carlos Caminha, 
-*International Conference on Enterprise Information Systems (ICEIS) 2025*  
+Zairo Bastos, João David Freitas, José Wellington Franco and Carlos Caminha
+*International Conference on Enterprise Information Systems 2025 (ICEIS)*  
 
 ### Best Paper Award 🥇
 **A Multi-Dimensional Benchmark of Large Language Models for Time Series Forecasting**  
