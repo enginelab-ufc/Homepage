@@ -41,7 +41,7 @@ Este diretório contém informações sobre todos os Trabalhos de Conclusão de 
 **Orientadores:** Prof. Dr. José Wellington Franco da Silva e Prof. Dr. Carlos de Oliveira Caminha Neto
 **Data**: 30/10/2026
 
-📄 [Monografia (PDF)](link-para-pdf)  
+📄 [Monografia (PDF)](http://repositorio.ufc.br/handle/riufc/88731)  
 
 ---
 
